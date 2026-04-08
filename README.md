@@ -39,6 +39,12 @@ Este projeto consiste em uma Análise Exploratória de Dados (EDA) aplicada ao s
    - Investigar padrões de vendas em feriados
    - Explorar correlação entre variáveis externas e vendas
 
+
+## Conclusão
+
+Com base na análise, identifiquei que as lojas com maior volume de vendas apresentaram picos nas semanas de feriado, e a correlação entre temperatura e vendas sugeriu que fatores externos impactam o consumo. Isso aponta para a necessidade de ajustar estratégias de vendas em datas especiais e monitorar variáveis climáticas para prever a demanda.
+
+
 ---
 
 ## Gráficos Gerados e Análises
@@ -83,7 +89,6 @@ python scripts/main.py
 
 
 ### Os gráficos serão exibidos automaticamente e as análises serão impressas no terminal.
-
 
 ## Tecnologias Utilizadas
 
